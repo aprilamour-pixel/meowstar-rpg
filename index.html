@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="theme-color" content="#2A1840">
+  <meta name="description" content="大帝的喵星传说 — 像素RPG Demo v1.0.0 | 星河创新 · 崇山集团">
+  <title>大帝的喵星传说 — 像素RPG Demo v1.0.0</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body {
+      background: #0a0a1a;
+      width: 100%; height: 100%;
+      overflow: hidden;
+      touch-action: none;
+      -webkit-touch-callout: none;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      min-height: 100dvh;
+    }
+    canvas {
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      -ms-interpolation-mode: nearest-neighbor;
+    }
+    /* iOS safe area */
+    @supports (padding: env(safe-area-inset-top)) {
+      body { padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left); }
+    }
+    /* 加载提示 */
+    #loading {
+      position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+      display: flex; flex-direction: column;
+      justify-content: center; align-items: center;
+      background: #2A1840; color: #F0C870;
+      font-family: monospace; font-size: 16px;
+      z-index: 9999; transition: opacity 1s;
+    }
+    #loading.hidden { opacity: 0; pointer-events: none; }
+    #loading .spinner { font-size: 32px; animation: pulse 1.5s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.2); } }
+  </style>
+  <script type="module" crossorigin src="./assets/index-CEbvq6v_.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/phaser-0RJB29YE.js">
+</head>
+<body>
+  <div id="loading">
+    <div class="spinner">🐱</div>
+    <p style="margin-top:12px;">大帝的喵星传说</p>
+    <p style="font-size:10px;color:#808080;margin-top:4px;">加载中...</p>
+  </div>
+</body>
+</html>
